@@ -75,13 +75,6 @@ In real business operations, **marketing attribution is a single decision proble
 
 ---
 
-## Preview the Spreadsheet Before You Download
-
-Want to inspect the layout, dashboard tabs, and formula structure first? You can view a live read-only preview in Google Sheets right now:
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1G-kV7i5hgy70sn1WgR6nDHlCChZSf8sv/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Preview Compatibility:** Google Sheets may occasionally display `#NAME?` warnings on certain modern Excel functions. This is strictly a Google Sheets preview limitation and does not occur in Microsoft Excel. For full automated functionality, open the downloaded `.xlsx` workbook in Microsoft Excel.
 
 ---
 
