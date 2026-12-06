@@ -12,7 +12,7 @@ This lightweight **CRM-to-Shopify marketing attribution Excel template** (plus f
 
 Built for small businesses, solo operators, and growing B2B/high-ticket ecommerce teams, it gives you **enterprise-grade revenue tracking without $2,000/month SaaS subscriptions, SQL, or coding**. Just paste your standard CSV exports into pre-built native Excel formulas (`XLOOKUP` and `SUMIFS`) to see which channels generate real cash—and which ones are quietly draining your ad budget.
 
-> 🌐 **Try the Logic Free in Your Browser:** [Launch the Free Interactive CRM-to-Shopify Attribution Web Calculator (No Signup, Sample CSV Ready)](https://hyvoid.github.io/crm-shopify-marketing-attribution-excel/)  
+> 🌐 **Try the Logic Free in Your Browser:** [Launch the Free Interactive CRM-to-Shopify Attribution Web Calculator (No Signup, Sample CSV Ready)](https://hyvoid.github.io/shopify-marketing-attribution/)  
 > *(For testing, use sample or de-identified data—see our [Privacy & Data Handling Notice](#privacy--data-handling-notice) below.)*
 >
 > 📥 **Get the Plug-and-Play Excel Workbook:** [Download the Full CRM-to-Shopify Marketing Attribution Excel Template (.xlsx — Unlocked, Actively Maintained, 30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution)
@@ -85,7 +85,7 @@ You do not need macros (VBA), Python, or API integrations. Follow this repeatabl
 1. **Export Your Lead Log (Marketing Acquisition CSV):** Download your lead capture list (`Customer Email`, `Created Date`, `First-Touch UTM Source / Campaign`) from Google Ads, Meta Lead Forms, Typeform, or your website form builder.
 2. **Export Your CRM Pipeline (Offline Sales CSV):** Export active and historical deals from **HubSpot, Salesforce, Pipedrive, Zoho CRM**, or your sales tracker to capture quoting and sales stage progress.
 3. **Export Your Shopify Orders CSV (Actual Revenue):** Download your order history from **Shopify or Shopify Plus**, including billing emails, net sales amounts, and payment statuses (`Paid` / `Refunded`).
-4. **Test the Matching Workflow Free in Browser:** Try the workflow immediately with synthetic or sample CSVs in the [**Free Browser-Based Attribution Calculator**](https://hyvoid.github.io/crm-shopify-marketing-attribution-excel/) to see how channel revenue reconciles. *(Please review the [Privacy & Data Handling Notice](#privacy--data-handling-notice) before using any production data.)*
+4. **Test the Matching Workflow Free in Browser:** Try the workflow immediately with synthetic or sample CSVs in the [**Free Browser-Based Attribution Calculator**](https://hyvoid.github.io/shopify-marketing-attribution/) to see how channel revenue reconciles. *(Please review the [Privacy & Data Handling Notice](#privacy--data-handling-notice) before using any production data.)*
 5. **Run Your Monthly Reporting Offline in Excel:** Ready to make this your permanent, ready-to-use monthly decision system? 📥 [**Get the Permanent CRM-to-Shopify Attribution Excel Template (.xlsx)**](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution) — save your custom channel mappings, filter out refunds automatically, and walk into every budget review with numbers that match your actual Shopify payouts.
 
 ---
