@@ -1,240 +1,165 @@
+
 # CRM to Shopify Marketing Attribution Excel Template: Track B2B Multi-Channel ROAS, Offline Sales Pipeline & Real Revenue
 
-<img width="1115" height="790" alt="image" src="https://github.com/user-attachments/assets/3d86efd1-7561-4232-b975-fa981c380293" />
+<img width="1115" height="790" alt="CRM to Shopify Marketing Attribution Excel Dashboard Preview" src="https://github.com/user-attachments/assets/3d86efd1-7561-4232-b975-fa981c380293" />
 
-![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform: Browser%20%2B%20Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)
-![Tool Type: Revenue Attribution & ROAS Calculator](https://img.shields.io/badge/Tool-B2B%20Attribution%20%26%20ROAS%20Model-orange.svg)
+![License: Apache 2.0 (Repository)](https://img.shields.io/badge/Repo%20License-Apache%202.0-blue.svg)
+![Format: Excel (.xlsx) + Browser Trial](https://img.shields.io/badge/Format-Excel%20(.xlsx)%20%2B%20Browser%20Trial-green.svg)
+![Tool Type: B2B Attribution & ROAS Model](https://img.shields.io/badge/Tool-B2B%20Attribution%20%26%20ROAS%20Model-orange.svg)
 
-**Spending money on Google, Meta, or LinkedIn ads—closing deals through quotes, emails, or a CRM—only to see Shopify credit all your revenue to "Direct Traffic"?**
+A lightweight **CRM-to-Shopify marketing attribution Excel template** designed to connect paid and organic lead generation, offline CRM sales pipelines (HubSpot, Salesforce, Pipedrive, Zoho, or custom quote trackers), and paid Shopify checkout revenue inside a single closed-loop reporting workbook.
 
-This lightweight **CRM-to-Shopify marketing attribution Excel template** (plus free browser ROAS calculator) connects your ad leads, offline CRM sales pipeline (HubSpot, Salesforce, Pipedrive, Zoho, or spreadsheets), and final Shopify checkout revenue into one clear, ready-to-use dashboard.
+Built for small businesses, solo operators, and B2B or high-ticket ecommerce teams, this **offline-to-online revenue attribution spreadsheet** uses deterministic email matching via native Excel formulas (`XLOOKUP` and `SUMIFS`)—requiring zero SQL, zero VBA macros, zero API engineering, and no recurring SaaS subscription. Paste your standard CSV exports to reconcile 90+ day sales cycles, filter out refunded orders, and evaluate ad channels by actual Shopify net revenue rather than front-end lead volume.
 
-Built for small businesses, solo operators, and growing B2B/high-ticket ecommerce teams, it gives you **enterprise-grade revenue tracking without $2,000/month SaaS subscriptions, SQL, or coding**. Just paste your standard CSV exports into pre-built native Excel formulas (`XLOOKUP` and `SUMIFS`) to see which channels generate real cash—and which ones are quietly draining your ad budget.
-
-> 🌐 **Try the Logic Free in Your Browser:** [Launch the Free Interactive CRM-to-Shopify Attribution Web Calculator (No Signup, Sample CSV Ready)](https://hyvoid.github.io/shopify-marketing-attribution/)  
-> *(For testing, use sample or de-identified data—see our [Privacy & Data Handling Notice](#privacy--data-handling-notice) below.)*
+> **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/crm-shopify-marketing-attribution-excel/) — Explore a representative CRM-to-Shopify attribution workflow in your browser using sample or de-identified CSV data (no signup required). This trial demonstrates the core problem-solving process; it does not include the full analysis, validation, and reusable reporting capabilities of the Excel workbook. *(Review the [Privacy & Data Handling Notice](#privacy--data-handling-notice) before using any non-sample data.)*
 >
-> 📥 **Get the Plug-and-Play Excel Workbook:** [Download the Full CRM-to-Shopify Marketing Attribution Excel Template (.xlsx — Unlocked, Actively Maintained, 30-Day Money-Back Guarantee)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution)
+> **Use the full Excel workbook:** [Get the CRM-to-Shopify Marketing Attribution Excel Template (.xlsx)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution) — Download the unlocked, actively maintained `.xlsx` workbook for repeatable monthly ROAS, CAC, and pipeline reconciliation offline (backed by a 30-day money-back guarantee).
+>
+> **Preview the workbook layout:** [View Read-Only Spreadsheet Preview in Google Sheets](https://docs.google.com/spreadsheets/d/1G-kV7i5hgy70sn1WgR6nDHlCChZSf8sv/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) — *(Preview channel only; Google Sheets may show `#NAME?` warnings on modern Excel functions that work normally in desktop Microsoft Excel.)*
 
 ---
 
-## Why Your Ad Reports Lie to You (Plain-English Industry Logic)
+## Browser Trial Experience vs. Full Excel Workbook at a Glance
 
-You do not need a data analytics degree to understand why standard marketing reports cause small businesses to lose money. If your customers do not buy on their very first website visit, **standard ad pixels and Google Analytics (GA4) are structurally blind to how you actually sell.**
+The interactive GitHub Pages demo and the downloadable Excel workbook solve the same attribution problem at two different depths. The **Browser Trial Experience** lets you walk through a representative email-matching flow in your browser so you can inspect how the logic works before downloading. The **Full Excel Workbook (`.xlsx`)** is the complete, offline analytical tool built for recurring monthly reconciliation, multi-month cohort tracking, data validation, and finance-ready reporting.
 
-### The $60,000 Blind Spot Most Business Owners Miss
-
-Imagine you spend **$5,000 on Google Ads** and **$5,000 on Facebook Ads** in January:
-
-- **Facebook Ads** brings you 100 cheap leads at **$50 each**. They download a brochure, ignore your follow-ups, and only buy **$2,000** worth of small accessories.
-- **Google Ads** brings you only 10 expensive leads at **$500 each**. Because they are serious B2B or high-ticket buyers, they do not check out on day one. They email your team, ask for a quote, request a sample in February, and finally click an emailed invoice link to pay **$60,000 on Shopify** in April.
-
-**Here is the trap that kills profitable ad campaigns:**
-Because 90 days passed between the January click and the April payment, the browser tracking cookie expired (most cookies die in 7 to 30 days due to Safari ITP and ad blockers). Worse, the buyer paid through an invoice link instead of clicking your ad again.
-
-- **What Shopify & GA4 report:** Google Ads made **$0**. "Direct Traffic" made **$60,000**.
-- **The costly mistake most teams make:** Seeing a "$500 cost per lead," you **shut off Google Ads** and move your budget into Facebook because "$50 leads look cheaper." Without realizing it, you just turned off the exact engine bringing in $60,000 orders.
-
-### The Core Fix: The "Email Receipt" Method
-
-Instead of trusting fragile browser cookies, this model uses the one piece of data that stays consistent from the first inquiry to the final bank deposit: **the customer's email address**.
-
-Think of it like stapling three paper receipts together on your desk:
-
-1. **Receipt 1 — Lead Capture Log:** Stamps `"Came from Google Ads"` permanently next to `buyer@company.com` the day they submit a form.
-2. **Receipt 2 — CRM Deal Pipeline:** Tracks whether `buyer@company.com` is in *Sample Sent*, *Quoted*, or *Negotiation*—so you know whether deals are stuck because of **bad leads** or **slow sales follow-up**.
-3. **Receipt 3 — Shopify Checkout Order:** When `buyer@company.com` pays $60,000 three months later, Excel matches the email back to Receipt 1 and hands the full **$60,000 credit back to Google Ads**.
-
----
-
-## Wait—If the Idea Is Simple, Why Do DIY Spreadsheets Usually Break?
-
-Once you understand the email-matching principle, it is tempting to think: *"Great! I'll just open Excel and write a quick `VLOOKUP` myself this afternoon."*
-
-In real business operations, **marketing attribution is a single decision problem—but it forces you to juggle multiple intersecting variables at once.** Even when operators understand the theory, DIY spreadsheets almost always break or output misleading ROAS numbers because of five overlooked edge cases:
-
-1. **Refunds, Cancellations & Unpaid Orders Inflating Your ROAS:** A quick `SUMIF` on a Shopify export accidentally counts refunded, voided, or pending draft orders as "winning ad revenue," tricking you into scaling unprofitable campaigns.
-2. **Repeat Buyers & Multiple Form Fills Breaking Lookups:** Real B2B buyers submit two quote forms or place five repeat orders over a year. Naive lookups grab the wrong timestamp, double-count your lead volume, or misassign channel credit.
-3. **Dirty Data & Inconsistent UTM Naming:** A single trailing space, capitalized email (`Buyer@Company.com` vs. `buyer@company.com`), or messy UTM tag (`google`, `Google_Ads`, `cpc`) causes silent `#N/A` errors that drop high-ticket orders right back into "Unattributed."
-4. **First-Touch vs. Last-Touch Double Counting:** If a buyer discovers you via Google Search and later returns via an email newsletter, DIY formulas often either credit 200% of the revenue (breaking your total) or ignore the discovery channel completely.
-5. **Blaming Ad Spend for a Sales Process Bottleneck:** Matching ads straight to Shopify without pulling in your latest CRM deal stage hides *where* money leaks—causing you to fire an ad channel when the real issue is quotes stalling in "Proposal Sent."
-
-**That is why this template exists:** Instead of spending 15+ hours building, debugging, and second-guessing complex cross-referenced formulas—only to wonder if your numbers are actually right—you get a **battle-tested, error-checked Excel system** that handles these moving parts automatically. Paste your exports, get executive-ready clarity in 5 minutes, and keep reusing it every month.
-
----
-
-## Common E-Commerce Attribution Pain Points & How This Tool Solves Them
-
-| Common Search Scenario / Pain Point | Why Native Tools Fail (GA4 / Ad Pixels / Shopify) | How This Attribution Excel Template Solves It | Core KPIs Unlocked |
-| :--- | :--- | :--- | :--- |
-| **Wasting Ad Spend on Cheap, Low-Quality Leads** | Ad platforms optimize for Cost Per Lead (CPL) without knowing if leads ever buy. | Links lead source logs directly to paid Shopify orders so you judge channels by real net revenue. | **Realized CAC** vs. **Actual ROAS** |
-| **Lost Tracking During Offline CRM Quoting** | UTM tags vanish when a prospect negotiates via email, phone, or PDF quote before paying a draft invoice. | Uses customer email as a permanent relational key from first click through CRM stages to checkout. | **Lead-to-Order Rate** & **Pipeline Velocity** |
-| **GA4 Last-Click Bias Hiding Top-of-Funnel Ads** | GA4 credits "Direct" or branded search when buyers return weeks later to pay an invoice. | Calculates side-by-side revenue credit for both initial discovery and final conversion touchpoints. | **First-Touch Revenue** vs. **Last-Touch Revenue** |
-| **90+ Day B2B Sales Cycles Breaking Ad Pixels** | Browser cookies expire in 7 to 30 days, erasing historical campaign credit on big orders. | Stores acquisition history permanently in Excel—100% immune to cookie expiration windows. | **Long-Cycle Cohort ROI** & **Customer LTV** |
-
----
-
-
----
-
-## Step-by-Step Workflow: Go From Messy CSVs to a Clear ROI Dashboard in 5 Minutes
-
-You do not need macros (VBA), Python, or API integrations. Follow this repeatable monthly routine:
-
-1. **Export Your Lead Log (Marketing Acquisition CSV):** Download your lead capture list (`Customer Email`, `Created Date`, `First-Touch UTM Source / Campaign`) from Google Ads, Meta Lead Forms, Typeform, or your website form builder.
-2. **Export Your CRM Pipeline (Offline Sales CSV):** Export active and historical deals from **HubSpot, Salesforce, Pipedrive, Zoho CRM**, or your sales tracker to capture quoting and sales stage progress.
-3. **Export Your Shopify Orders CSV (Actual Revenue):** Download your order history from **Shopify or Shopify Plus**, including billing emails, net sales amounts, and payment statuses (`Paid` / `Refunded`).
-4. **Test the Matching Workflow Free in Browser:** Try the workflow immediately with synthetic or sample CSVs in the [**Free Browser-Based Attribution Calculator**](https://hyvoid.github.io/shopify-marketing-attribution/) to see how channel revenue reconciles. *(Please review the [Privacy & Data Handling Notice](#privacy--data-handling-notice) before using any production data.)*
-5. **Run Your Monthly Reporting Offline in Excel:** Ready to make this your permanent, ready-to-use monthly decision system? 📥 [**Get the Permanent CRM-to-Shopify Attribution Excel Template (.xlsx)**](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution) — save your custom channel mappings, filter out refunds automatically, and walk into every budget review with numbers that match your actual Shopify payouts.
-
----
-
-## Legacy Analytics vs. This CRM-to-Shopify Attribution Model
-
-| Real-World Decision Scenario | Default Stack (GA4 + Ad Pixels + Shopify Reports) | With This CRM-to-Shopify Attribution Template |
+| Capability / Component | Browser Trial Experience (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
 | :--- | :--- | :--- |
-| **Deciding Where to Put Next Month's Ad Budget** | You scale whichever channel has the cheapest Cost Per Lead (CPL), flooding yourself with tire-kickers. | Budget shifts directly toward channels generating **verified Shopify net revenue** and **closed-won deals**. |
-| **Offline Quote to Shopify Draft Order Invoices** | UTM tracking breaks the moment you email a custom Shopify invoice or PDF quote. | **First-touch acquisition source stays attached** from initial inquiry all the way to paid checkout. |
-| **Long Sales Cycles (30 to 180+ Days)** | Cookies expire; delayed high-ticket orders get dumped into `Direct / None`. | **Permanent email-key history** preserves attribution across months and repeat wholesale orders. |
-| **Ending the Marketing vs. Sales Blame Game** | Marketing reports "great lead volume" while sales says "leads are junk"—trapped in separate CSVs. | One **unified Lead -> Pipeline -> Paid Order dashboard** shows exactly where conversion drops. |
-| **Justifying Ad Spend to Partners, Bosses, or CFOs** | Ad platform dashboards claim inflated ROAS numbers that never match your bank deposits. | Every dollar of attributed revenue **ties back to a real Shopify Order ID** for finance-grade auditability. |
+| **Best For** | Understanding the email-key matching logic and testing a quick representative scenario | Running complete, repeatable monthly ROAS, CAC, and pipeline attribution on real business exports |
+| **Role in Product System** | Interactive product walkthrough & trial experience (not a full web edition) | Complete 6-tab relational Excel workbook for recurring operational use |
+| **Privacy & Offline Use** | Browser-based trial; this README does not establish whether uploaded data stays client-side or is retained (use synthetic data only) | 100% local offline `.xlsx` file on your computer—zero macros, zero cloud uploads, zero APIs |
+| **Save & Reuse Work** | Single-session browser testing only; does not store multi-month history | Permanent local workbook; append monthly rows to preserve 90+ day and repeat-buyer attribution |
+| **Relational Data Architecture** | Simplified representative matching flow | Complete 4-layer architecture across 6 interconnected structured tables |
+| **Order Status & Refund Controls** | Basic demonstration | Automated exclusion of `Refunded`, `Voided`, and `Pending` Shopify orders from net ROAS |
+| **First-Touch vs. Last-Touch & Cycle Metrics** | Representative channel summary view | Full order-level First-Touch vs. Last-Touch revenue allocation plus sales cycle duration |
+| **CRM Sales Stage Diagnostics** | Limited preview | Latest CRM deal stage lookup (`XLOOKUP`) to separate ad quality from quoting bottlenecks |
+| **Built-In Data Hygiene Guardrails** | — | Email format flags, duplicate ID alerts (`Lead_ID`, `Opportunity_ID`, `Order_ID`), channel dictionary warnings, and `#DIV/0!` protection |
+| **Customization & Access Terms** | Free browser access (no signup); read-only demo scope | Unlocked `.xlsx` one-time purchase via Theseus Workshop with ongoing maintenance updates & 30-day refund guarantee |
+
+*Note on preview channels:* The [Google Sheets preview](https://docs.google.com/spreadsheets/d/1G-kV7i5hgy70sn1WgR6nDHlCChZSf8sv/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) is a read-only layout inspection channel, not a separate edition. Full formula functionality requires desktop Microsoft Excel (Microsoft 365 or Excel 2021+).
 
 ---
 
-## Who This Is Built For (And When You Don't Need It)
+## What It Helps You Track
 
-This workbook is designed for practical operators managing **hybrid online-to-offline sales** who want professional-grade decision clarity without hiring a data team:
+When marketing leads, offline CRM quotes, and Shopify orders live in disconnected tools, ad platforms and default web analytics systematically misreport which campaigns produce real cash. The full Excel workbook connects those three exports to answer the core commercial questions below:
 
-- **Small Business Owners, Solo Founders & B2B Ecommerce Operators:** Looking for a *Shopify B2B revenue tracking spreadsheet* or *offline quote-to-checkout attribution template* to immediately see which ads bring real wholesale or high-ticket buyers—so you can stop guessing with your own cash.
-- **Generalist Marketers & Paid Media Managers (Google / Meta / LinkedIn Ads):** Needing an *offline conversion ROAS calculator in Excel* to prove why higher-CPL search campaigns (in building materials, industrial supplies, medical equipment, or custom manufacturing) actually drive the highest profit.
-- **High-Ticket Custom D2C Brands (Furniture, Jewelry, Custom Apparel, Home Improvement):** Needing a *consultation-to-Shopify order tracker* where customers book a call or order samples weeks before checking out online.
-- **Sales Ops / RevOps Leads & Small Agencies:** Looking for a *HubSpot-to-Shopify* or *Salesforce-to-Shopify reconciliation spreadsheet* to run fast, impressive Monthly Business Reviews (MBRs) using plain CSV exports—without paying for enterprise attribution software.
-
-*Honest Scope Note:* You do **not** need this workbook if you run a low-ticket impulse B2C store where 95% of shoppers buy immediately on their first click, or if you require real-time streaming enterprise CDP pipelines and view-through impression modeling.
-
----
-
-## Proof of Logic: 3 Costly Analytical Traps & a Worked B2B Example
-
-If you want to verify the exact math and industry rules built into the workbook, here is how it prevents the three most common attribution mistakes—using transparent, auditable Excel formulas.
-
-### Trap 1 — Optimizing for Cost Per Lead (CPL) Instead of Realized ROAS
-
-An operator compared two channels strictly on front-end ad platform metrics:
-
-| Acquisition Channel | Reported CPL |
-| :--- | :--- |
-| Facebook Lead Ads | $31 |
-| Google Search Ads | $127 |
-
-Budget was moved to Facebook. Six months later, after matching emails to actual paid Shopify orders:
-
-| Acquisition Channel | Realized Shopify Revenue |
-| :--- | :--- |
-| Facebook Lead Ads | $74,000 |
-| Google Search Ads | $512,000 |
-
-**How the workbook enforces revenue-weighted decisions:**
-
-```text
-Marketing ROI (%) = (Attributed Shopify Revenue - Channel Ad Spend) / Channel Ad Spend
-```
-
-```excel
-=SUMIFS(
-  Revenue_Attribution_Calc[FT_Attributed_Rev],
-  Revenue_Attribution_Calc[First_Touch_Source],
-  [@Channel]
-)
-```
+| User Question / Attribution Pain Point | Why Native Tools Fail (GA4 / Ad Pixels / Shopify) | What the Excel Workbook Handles | Core Output or Decision Supported |
+| :--- | :--- | :--- | :--- |
+| **Which ad channels bring paying buyers vs. cheap non-buying leads?** | Ad platforms optimize for front-end Cost Per Lead (CPL) without seeing offline closes. | Matches lead capture logs directly to paid Shopify orders and compares net revenue against channel ad spend. | **Realized ROAS** vs. **Customer Acquisition Cost (CAC)** for budget reallocation |
+| **How do we keep attribution intact during offline quoting?** | UTM tags disappear when buyers leave the website to negotiate via email, phone, PDF quote, or draft invoice link. | Uses the customer email address as a permanent relational key from initial lead capture through CRM stages to checkout. | **Lead-to-Order Conversion Rate** & **Closed-Loop Quote-to-Cash Reconciliation** |
+| **Are top-of-funnel search/social ads getting robbed of credit?** | Last-click analytics (GA4) credit `Direct` or branded search when buyers return weeks later to pay an invoice. | Calculates side-by-side revenue credit across both initial discovery and final conversion touchpoints. | **First-Touch Revenue** vs. **Last-Touch Revenue** comparison |
+| **How do we track 30–180+ day B2B sales cycles after cookies expire?** | Browser cookies typically expire in 7–30 days (ITP/ad blockers), wiping historical campaign credit before big orders close. | Stores historical acquisition timestamps permanently inside structured Excel tables, independent of browser cookies. | **Long-Cycle Sales Duration**, **Cohort ROI** & **Repeat Wholesale Attribution** |
+| **Is low ROI caused by bad ad traffic or slow sales follow-up?** | Matching ad spend straight to checkout hides what happened during quoting and negotiation. | Pulls the latest CRM deal stage into each customer record alongside acquisition source and order status. | **Funnel Bottleneck Diagnosis** (Marketing traffic issue vs. CRM quoting stall) |
 
 ---
 
-### Trap 2 — Trusting Shopify "Direct" Attribution on Delayed B2B Orders
+## Quick Start Workflow
 
-A typical consultative buyer journey looks like this:
+Follow this repeatable monthly routine in the **Full Excel Workbook (`.xlsx`)** to turn raw exports into a verified multi-channel ROI dashboard—no VBA, Python, or API setup required:
 
-```text
-Google Search Ad -> Quote Form -> Discovery Call -> Sample Shipped -> Email Invoice Link -> Shopify Checkout
-```
+1. **Export Your Lead Acquisition CSV (Marketing Data):** Download your lead log (`Customer Email`, `Created Date`, `First-Touch UTM Source / Campaign`) from Google Ads, Meta Lead Forms, LinkedIn, Typeform, or your website form builder, and paste values into `Lead_Source_Log`.
+2. **Export Your CRM Deal Pipeline CSV (Offline Sales Progression):** Export active and historical deals (`Email`, `Opportunity_ID`, `Sales_Stage`, `Quoted Value`) from HubSpot, Salesforce, Pipedrive, Zoho CRM, or your quoting sheet, and paste values into `CRM_Sales_Pipeline`.
+3. **Export Your Shopify Orders CSV (Actual Checkout Revenue):** Download transactional order history (`Billing Email`, `Shopify_Order_ID`, `Net Revenue`, `Order_Status`) from Shopify or Shopify Plus, and paste values into `Shopify_Orders_Raw`.
+4. **Check Automated Hygiene Guardrails:** Review any highlighted alerts for malformed emails, duplicate IDs, or unmapped UTM source names so messy exports do not silently skew your totals.
+5. **Inspect `Channel_ROI_Dashboard` & Decide:** Review verified net Shopify revenue, Realized ROAS, CAC, First-Touch vs. Last-Touch credit, and CRM stage drop-offs—knowing every attributed dollar ties back to an actual paid Shopify Order ID.
 
-Because the buyer paid via an emailed invoice 90 days later, Shopify logged `Conversion Source = Direct`. Management assumed Google Ads produced zero sales.
-
-**How the workbook decouples attribution from expired browser cookies:**
-
-```excel
-=XLOOKUP(
-  [@Email],
-  Customer_Master[Email],
-  Customer_Master[First_Touch_Source],
-  "Direct / Unattributed"
-)
-```
+> **Trying the workflow first in GitHub Pages:** You can experience a simplified version of **Steps 1–3 and the core email-matching output** right now in the [Interactive Browser Trial](https://hyvoid.github.io/crm-shopify-marketing-attribution-excel/) using sample or synthetic CSVs. Full refund filtering, multi-month cohort retention, CRM stage lookups, data validation guardrails, and reusable custom channel dictionaries require the [Full Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution).
 
 ---
 
-### Trap 3 — Auditing Marketing Traffic Without CRM Sales Stage Visibility
+## The Business Logic & Methodology
 
-When revenue dips, teams often kill their ads prematurely. Inspecting the full funnel reveals whether leads are genuinely unqualified or simply stuck in quoting:
+### The Industry Logic Behind B2B & High-Ticket E-Commerce Attribution (and 3 Costly Blind Spots)
 
-```text
-Ad Click -> Lead Captured -> CRM Qualification -> Custom Proposal -> Negotiation -> Closed Won (Shopify)
-```
+> **Core Operational Principle:** In any business where buyers request quotes, evaluate samples, or negotiate offline before paying online, **session-based browser cookies measure website clicks—not commercial revenue.** Accurate attribution requires anchoring acquisition history to a durable customer identifier (email) rather than a temporary browser session.
 
-**How the workbook pulls the latest CRM stage into your attribution view:**
+When small businesses and growing teams rely solely on ad platform dashboards, GA4, and default Shopify reports, three recurring blind spots distort budget decisions:
 
-```excel
-=XLOOKUP(
-  [@Email],
-  CRM_Sales_Pipeline[Email],
-  CRM_Sales_Pipeline[Sales_Stage],
-  "Direct Checkout (Non-CRM)",
-  0,
-  -1
-)
-```
+#### Blind Spot 1 — The "Cheap Lead" Mirage (Optimizing for CPL Instead of Realized Revenue)
 
----
+* **What happens in practice (Illustrative Example):** Suppose a company spends **\$5,000 on Facebook Ads** and **\$5,000 on Google Search Ads** in January. Facebook generates 100 leads at **\$50 CPL**—mostly brochure downloads that yield **\$2,000** in small accessory orders. Google Ads generates only 10 leads at **\$500 CPL**, but one serious B2B buyer requests a custom quote, evaluates a sample in February, and pays **\$60,000** via a Shopify invoice in April.
+* **Why the common approach fails:** Front-end ad platforms optimize for form submissions without visibility into offline closing rates or invoice size.
+* **The consequence:** Judging purely on CPL, the operator panics over Google's \$500 lead cost, cuts Google Ads, and shifts budget into Facebook—shutting down the channel responsible for the \$60,000 order.
+* **How this workbook addresses it:** `Revenue_Attribution_Calc` and `Channel_ROI_Dashboard` evaluate every channel by reconciled paid Shopify net revenue (`Realized ROAS` and `True CAC`), preventing cheap, non-converting lead volume from hijacking ad spend.
 
-### Worked End-to-End B2B Attribution Example
+#### Blind Spot 2 — The "Direct Traffic" Illusion (Cookie Decay & Emailed Invoice Links)
 
-| Input Parameter | Recorded Value |
-| :--- | :--- |
-| Customer Identifier | `support@theseusworkshop.com` |
-| First-Touch Channel | Google Ads (High-Intent Search) |
-| Total Campaign Ad Spend | $15,000 |
-| CRM Quoted Opportunity | $62,000 |
-| Sales Cycle Length | 117 Days |
-| Final Paid Shopify Order | $48,500 |
+* **What happens in practice:** A high-ticket buyer clicks a search ad in January, submits a quote request, negotiates over email for 90 days, and completes checkout via a Shopify draft order link sent by a sales rep.
+* **Why the common approach fails:** Most browser cookies expire within 7 to 30 days (or are cleared by Safari ITP and ad blockers), and opening an invoice link from an email client starts a new session without original UTM parameters.
+* **The consequence:** Shopify and GA4 attribute the delayed order to `Direct / None` while reporting **\$0** for the original acquisition campaign.
+* **How this workbook addresses it:** The workbook applies the **"Email Receipt" Method**. Think of it like stapling three paper receipts together: `Lead_Source_Log` permanently stamps the originating channel onto `buyer@company.com`, `CRM_Sales_Pipeline` tracks the offline quoting stages, and `Shopify_Orders_Raw` matches the eventual payment back to the original email key via `Customer_Master`—restoring full revenue credit regardless of how many months passed.
 
-**Customer Journey:**
-```text
-Google Ads Click -> Website RFQ Form -> HubSpot Deal -> Technical Consultation -> PDF Quote -> PO Approved -> Shopify Invoice Paid
-```
+#### Blind Spot 3 — The Marketing-vs.-Sales Blame Blind Spot (Auditing Ads Without CRM Visibility)
 
-**Reconciled Dashboard Output:**
-
-| Output Metric | Calculated Value |
-| :--- | :--- |
-| First-Touch Attributed Revenue | $48,500 |
-| Last-Touch Attributed Revenue | $48,500 |
-| Total Channel Marketing Cost | $15,000 |
-| Net Marketing ROI | 223.3% (3.23x ROAS) |
-| Realized Customer Acquisition Cost (CAC) | $15,000 |
+* **What happens in practice:** A campaign's closed revenue drops over a quarter, and leadership immediately assumes lead quality has deteriorated and pauses the ad channel.
+* **Why the common approach fails:** Connecting ad spend directly to Shopify checkout ignores everything that happens in the middle of the funnel (discovery calls, technical scoping, custom pricing, and proposal follow-up).
+* **The consequence:** Teams cut healthy discovery campaigns when the real leak is operational—such as quotes stalling unanswered in `Proposal Sent` or pricing friction during negotiation.
+* **How this workbook addresses it:** By pulling each customer's latest `Sales_Stage` from `CRM_Sales_Pipeline` into the attribution view, operators can distinguish upstream lead quality problems (failing at qualification) from downstream quoting bottlenecks.
 
 ---
 
-## Under the Hood: Relational Workbook Architecture & Built-In Guardrails
+### Why Understanding Email-Key Attribution Is Easy — But Applying It Yourself Breaks Down
 
-Unlike fragile single-tab spreadsheets, this `.xlsx` template uses a clean four-layer relational table architecture so your raw inputs never corrupt your calculations:
+Once you see the "Email Receipt" logic, it is natural to think: *"I can just open Excel and write a quick `VLOOKUP` myself."*
+
+Attribution looks like a single lookup problem until multiple real-world variables collide inside live business exports. Even when operators understand the methodology clearly, manual DIY spreadsheets frequently break or output misleading numbers across these six interacting factors:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Refunds, Cancellations & Pending Orders** | A quick `SUMIF` on raw Shopify exports accidentally counts refunded, voided, or unpaid draft orders as attributed ad revenue, inflating ROAS. | Enumerated `Order_Status` rules (`Paid` / `Refunded` / `Pending`) automatically exclude unpaid and refunded orders from net attributed revenue. |
+| **Repeat Buyers & Multiple Quote Requests** | Real B2B accounts submit multiple quote forms or place repeat orders across months; naive `VLOOKUP` formulas pull the wrong timestamp or double-count lead volume. | `Customer_Master` separates unique customer identity deduplication from transactional order rows, preserving clean First-Touch and Last-Touch stitching. |
+| **Dirty Emails & Inconsistent UTM Naming** | Trailing spaces, inconsistent casing (`Buyer@Company.com`), malformed addresses, or messy UTM tags (`google`, `Google_Ads`, `cpc`) trigger silent `#N/A` dropouts back into `Unattributed`. | Built-in validation rules flag invalid email strings and unmapped UTM channel names against a standardized channel dictionary before they skew totals. |
+| **First-Touch vs. Last-Touch Double Counting** | Crediting both the discovery ad and a later email click in the same column inflates total attributed revenue above actual Shopify sales. | Separate `FT_Attributed_Rev` and `LT_Attributed_Rev` calculation columns keep both perspectives side-by-side without inflating overall revenue totals. |
+| **Duplicate Export Rows Across Months** | Appending overlapping monthly CSV exports accidentally duplicates `Shopify_Order_ID` or `Lead_ID` rows, silently doubling reported performance. | Conditional formatting duplicate warnings on `Lead_ID`, `Opportunity_ID`, and `Shopify_Order_ID` highlight repeated records immediately. |
+| **Formula Fragility When Pasting New Data** | In single-tab DIY sheets, pasting new rows shifts cell references, overwrites formulas, or throws `#DIV/0!` errors on zero-spend rows. | A 4-layer relational table design isolates raw paste inputs from calculation and output tabs, with positive-spend guards preventing `#DIV/0!` breaks. |
+
+---
+
+### Legacy Analytics & Everyday DIY Spreadsheets vs. This Workbook
+
+| Real-World Challenge | Legacy Analytics & Common DIY Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Allocating Next Month's Paid Media Budget** | Relying on ad platform CPL or platform-claimed ROAS screenshots that rarely reconcile with actual bank deposits. | Ties every attributed dollar directly to a paid `Shopify_Order_ID` in `Channel_ROI_Dashboard` alongside actual channel ad spend. |
+| **Reconciling Offline Quotes & Draft Invoices** | Manually cross-checking CRM spreadsheets against Shopify exports each month, leaving high-ticket draft orders tagged as `Direct / None`. | Standardizes a repeatable 3-CSV paste workflow where `Customer_Master` reconnects first-touch acquisition sources to final Shopify payments automatically. |
+| **Tracking 30–180+ Day Sales Cycles** | Losing attribution visibility after 7–30 day cookie windows expire, or maintaining brittle, one-off lookup tabs that break when new months are added. | Uses structured Excel tables designed for appending monthly exports so multi-month and repeat-order histories remain intact under your control. |
+| **Diagnosing Conversion Drops Across Teams** | Separate marketing CSVs and sales reports fuel debates over whether leads are low quality or sales follow-up is slow. | Brings acquisition source, latest CRM `Sales_Stage`, and paid Shopify status onto one auditable view so both teams inspect the same numbers. |
+| **Auditing & Catching Export Errors** | Dirty emails, refunded orders, and duplicate IDs go unnoticed in manual `SUMIF`/`VLOOKUP` sheets until a leadership review exposes the mismatch. | Surfaces data issues through built-in validation rules and conditional formatting flags—leaving final cleanup and channel mapping decisions transparent and under user control. |
+
+---
+
+## Who Uses This Workbook & Supported Scenarios
+
+This workbook is engineered for operators managing **hybrid online-to-offline sales motions**—where prospects discover you online, talk to your team or receive quotes offline, and complete payment via Shopify:
+
+* **Small Business Owners, Solo Founders & Wholesale Operators:** Managing ad spend directly and needing a practical *Shopify B2B revenue tracking spreadsheet* or *offline quote-to-checkout attribution template* to see which ads produce real paying accounts.
+* **Generalist Marketers & Paid Media Managers (Google / Meta / LinkedIn Ads):** Needing an *offline conversion ROAS calculator in Excel* to verify whether higher-CPL search campaigns (e.g., building materials, industrial supplies, medical equipment, or custom manufacturing) deliver the strongest net return.
+* **High-Ticket Custom D2C Brands (Furniture, Jewelry, Custom Apparel, Home Improvement):** Tracking consultation-to-order journeys where buyers book design calls or order swatches weeks before checking out on Shopify.
+* **RevOps Leads, Sales Operations & Small Agencies:** Running *HubSpot-to-Shopify* or *Salesforce-to-Shopify* reconciliation during Monthly Business Reviews (MBRs) using plain CSV exports rather than expensive enterprise attribution software.
+
+### Scope Boundaries (When This Tool Is Not the Right Fit)
+
+* **Low-ticket impulse B2C stores:** If 95%+ of your customers buy immediately on their first website visit without quoting or offline follow-up, native Shopify and GA4 reporting is typically sufficient.
+* **Enterprise real-time streaming / impression modeling:** This deterministic spreadsheet model is **not** designed for real-time API streaming, view-through ad impression modeling, or algorithmic multi-touch attribution requiring a dedicated Customer Data Platform (CDP).
+* **Platform compatibility:** Full formula automation requires desktop **Microsoft Excel (Microsoft 365 or Excel 2021+)**. Older Excel versions (2016/2019) or Google Sheets do not consistently support all modern dynamic `XLOOKUP` behaviors used in the `.xlsx` workbook.
+
+---
+
+## Technical Details
+
+<details>
+<summary><strong>Click to expand: Relational Workbook Architecture, Key Formulas, Worked Example & Validation Rules</strong></summary>
+
+### 1. Relational Workbook Architecture (`.xlsx` Full Workbook)
+
+The Excel workbook separates raw inputs, identity resolution, attribution calculation, and executive reporting across four relational layers using structured Excel Tables:
 
 ```text
 INPUT LAYER (Raw CSV Paste)
 │
 ├── Lead_Source_Log          (First-touch UTM & acquisition capture)
-├── CRM_Sales_Pipeline       (HubSpot / Salesforce / Pipedrive deal stages)
-└── Shopify_Orders_Raw       (Transactional net revenue & order status)
+├── CRM_Sales_Pipeline       (HubSpot / Salesforce / Pipedrive / Zoho deal stages)
+└── Shopify_Orders_Raw       (Transactional net revenue & payment status)
             │
             ▼
 MAPPING LAYER (Identity Resolution)
@@ -254,16 +179,105 @@ OUTPUT LAYER (Executive Reporting)
 
 | Worksheet Tab Name | Operational & Analytical Purpose |
 | :--- | :--- |
-| **Lead_Source_Log** | Captures initial acquisition touchpoints (Google Ads, Organic SEO, Paid Social, Trade Shows) |
-| **CRM_Sales_Pipeline** | Tracks deal stages, quoted values, and offline sales progression |
-| **Shopify_Orders_Raw** | Stores exported Shopify transactions, net revenue, and payment status |
-| **Customer_Master** | Resolves unified customer identity via deterministic email key mapping |
-| **Revenue_Attribution_Calc** | Runs First-Touch and Last-Touch attribution formulas across matched records |
-| **Channel_ROI_Dashboard** | Outputs executive ROAS, CAC, CPL-to-Order ratios, and budget allocation tables |
+| **`Lead_Source_Log`** | Captures initial customer acquisition touchpoints (Google Ads, Organic SEO, Paid Social, Trade Shows) |
+| **`CRM_Sales_Pipeline`** | Tracks commercial deal stages, quoted opportunity values, and offline sales progression |
+| **`Shopify_Orders_Raw`** | Stores exported Shopify checkout transactions, net revenue, and payment status (`Paid` / `Refunded` / `Pending`) |
+| **`Customer_Master`** | Resolves unified customer identity via deterministic email key mapping |
+| **`Revenue_Attribution_Calc`** | Executes First-Touch and Last-Touch attribution formulas and calculates sales cycle duration |
+| **`Channel_ROI_Dashboard`** | Outputs executive ROAS, CAC, CPL-to-Order ratios, and budget allocation summaries |
 
-### Built-In Data Validation & Error-Prevention Rules
+*Note on the GitHub Pages Browser Trial:* The browser experience implements a simplified, single-session demonstration of email-key matching to illustrate the core reconciliation concept. It does not reproduce the workbook's full 6-tab relational table model, persistent monthly cohort storage, or Excel data validation rules.
 
-Every key column includes guardrails so dirty exports do not silently ruin your numbers:
+### 2. Data Reconciliation Flow
+
+```text
+Raw CSV Exports (Marketing + CRM + Shopify)
+     ↓
+Email Format & Hygiene Validation
+     ↓
+Deterministic Customer Identity Resolution (Customer_Master)
+     ↓
+Paid Order Revenue Matching (Excludes Refunded / Voided / Pending)
+     ↓
+First-Touch vs. Last-Touch Attribution Calculation
+     ↓
+Channel Ad Spend Comparison (ROAS & Realized CAC)
+     ↓
+Executive Management ROI Dashboard
+```
+
+### 3. Representative Native Excel Formulas
+
+**Channel-Level First-Touch Revenue Aggregation (`SUMIFS`):**
+
+```excel
+=SUMIFS(
+  Revenue_Attribution_Calc[FT_Attributed_Rev],
+  Revenue_Attribution_Calc[First_Touch_Source],
+  [@Channel]
+)
+```
+
+**Marketing ROI Calculation:**
+
+```text
+Marketing ROI (%) = (Attributed Shopify Revenue - Channel Ad Spend) / Channel Ad Spend
+```
+
+**Cookie-Independent First-Touch Channel Lookup (`XLOOKUP`):**
+
+```excel
+=XLOOKUP(
+  [@Email],
+  Customer_Master[Email],
+  Customer_Master[First_Touch_Source],
+  "Direct / Unattributed"
+)
+```
+
+**Latest CRM Deal Stage Lookup (`XLOOKUP` Reverse Search):**
+
+```excel
+=XLOOKUP(
+  [@Email],
+  CRM_Sales_Pipeline[Email],
+  CRM_Sales_Pipeline[Sales_Stage],
+  "Direct Checkout (Non-CRM)",
+  0,
+  -1
+)
+```
+
+### 4. Worked B2B Attribution Example (Illustrative Case)
+
+**Input Parameters:**
+
+| Input Variable | Recorded Value |
+| :--- | :--- |
+| Customer Identifier | `buyer@example-client.com` |
+| First-Touch Channel | Google Ads (High-Intent Search) |
+| Total Campaign Ad Spend | \$15,000 |
+| CRM Quoted Opportunity | \$62,000 |
+| B2B Sales Cycle Length | 117 Days |
+| Final Paid Shopify Order | \$48,500 |
+
+**End-to-End Customer Journey:**
+
+```text
+Google Ads Click → Website RFQ Form → HubSpot Deal Created → Technical Consultation → PDF Quotation → PO Approved → Shopify Invoice Paid
+```
+
+**Reconciled Dashboard Outputs:**
+
+| Output Metric | Calculated Value |
+| :--- | :--- |
+| First-Touch Attributed Revenue | \$48,500 |
+| Last-Touch Attributed Revenue | \$48,500 |
+| Total Channel Marketing Cost | \$15,000 |
+| Net Marketing ROI | 223.3% (3.23x ROAS) |
+| Realized Customer Acquisition Cost (CAC) | \$15,000 |
+
+### 5. Built-In Spreadsheet Data Validation Rules
 
 | Column Field | Validation Rule Applied | Error Handling Behavior |
 | :--- | :--- | :--- |
@@ -274,57 +288,76 @@ Every key column includes guardrails so dirty exports do not silently ruin your 
 | `Sales_Stage` | Restricted drop-down list (enumerated stages) | Data validation input alert |
 | `Revenue` | Numeric value `>= 0` | Blocks negative entries or text strings |
 | `Marketing_Cost` | Positive numeric value `> 0` | Prevents `#DIV/0!` errors in ROAS & ROI columns |
-| `Order_Status` | Enumerated (`Paid` / `Refunded` / `Pending`) | Automatically excludes unpaid/refunded orders from net ROAS |
+| `Order_Status` | Enumerated (`Paid` / `Refunded` / `Pending`) | Excludes unpaid/refunded orders from net ROAS |
 | `Attribution_Source` | Must match standardized channel dictionary | Generates unmapped channel warning |
 
----
-
-## About the Creator & the Business Decision Toolbox
-
-My mission is simple: **take expert-level operational and financial frameworks—normally locked behind pricey consultants or complex enterprise software—and turn them into affordable, ready-to-use Excel tools that everyday operators can run in minutes.**
-
-This workbook is part of an actively maintained catalog of spreadsheet decision toolkits spanning **Marketing & Growth, Cash Flow Management, Supply Chain, Lean Production, Construction, and Compliance**. Every flagship template is continuously refined based on real-world user feedback and edge cases, built around one practical question:
-
-> **What exact data points need to sit on a single screen so you can make your next business decision with total confidence?**
-
-### Other Marketing & Operational Analytics Tools in This Series
-
-- **[Marketing-Audit-Decision-Console](https://github.com/HyVoid/Marketing-Audit-Decision-Console)** — *What should we fix first in marketing performance?* — Audit marketing channel performance by reconciling ad spend data with actual revenue attribution.
-- **[Marketing-Budget-Allocation-Simulator](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator)** — *Where should the next dollar of marketing spend go?* — Allocate marketing budget across channels using portfolio theory and return simulation.
-- **[Paid-Media-Data-Hub](https://github.com/HyVoid/Paid-Media-Data-Hub)** — *How do we turn paid media exports into usable performance data?* — Transform paid media data exports into standardized decision-ready performance reports.
-- **[tiktok-marketing-roi-calculator](https://github.com/HyVoid/tiktok-marketing-roi-calculator)** — *Which monthly agency actions are justified by performance evidence?* — Standardize agency performance reporting and benchmark TikTok campaign results against strategic objectives.
-- **[Membership-Engagement-Analytics-Workspace](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace)** — *Which members are engaged, slipping, or ready for intervention?* — Identify member churn risk and engagement trends across lifetime participation history.
-- **[igaming-affiliate-ftd-analyzer-excel](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel)** — *Which affiliate and media-buying traffic sources deserve more budget, holding, cutting, or review?* — Evaluate early player cohorts against cost-per-first-time-depositor thresholds.
+</details>
 
 ---
 
 ## Questions, Feedback & Ongoing Product Updates
 
-This flagship workbook is actively maintained and iterated based on real operator workflows. Use Discussions for workflow questions or feature requests, and Issues for reproducible technical bugs:
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
 
-- **Questions & workflow fit:** [Ask about CRM imports, Shopify order matching, UTM attribution, or ROAS / CAC interpretation](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas & improvements:** [Suggest another attribution workflow, matching rule, channel view, or reporting output](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a technical problem:** [Open the CRM-to-Shopify attribution issue form](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel/issues/new?template=bug-report.yml)
-- **Product updates:** [Follow ongoing maintenance, bug fixes, and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+* **Questions & workflow fit:** [Ask about CRM imports, Shopify order matching, UTM attribution, or ROAS / CAC interpretation](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+* **Ideas & improvements:** [Suggest another attribution workflow, matching rule, channel view, or reporting output](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* **Report a bug or issue:** [Open the CRM-to-Shopify attribution issue form](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel/issues/new?template=bug-report.yml)
+* **Product updates & changelog:** [Follow product updates and maintenance notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-For matching or attribution questions, please specify your source systems, identifier type, and affected metric using synthetic examples only—never share real customer data publicly.
+*Privacy reminder: Share synthetic or anonymized data only. Never post customer email addresses, customer names, order records, raw CRM or Shopify exports, ad account credentials, or unredacted commercial campaign data in public GitHub Issues or Discussions.*
+
+---
+
+## About Theseus Workshop
+
+**Practical industry frameworks, simplified into everyday Excel tools.**
+
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+
+* **Get this tool:** [CRM-to-Shopify Marketing Attribution Excel Template Product Page](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution)
+* **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+
+### Companion Tools
+
+Explore related marketing and commercial analytics workbooks that support adjacent budget, audit, and retention decisions:
+
+* [**Marketing-Audit-Decision-Console**](https://github.com/HyVoid/Marketing-Audit-Decision-Console) — Audit overall marketing channel performance by reconciling ad spend with revenue attribution to decide what to fix first.
+* [**Marketing-Budget-Allocation-Simulator**](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator) — Model where the next dollar of marketing spend should go across channels using portfolio logic and return simulation.
+* [**Paid-Media-Data-Hub**](https://github.com/HyVoid/Paid-Media-Data-Hub) — Standardize raw paid media exports into clean, decision-ready channel performance reports.
+* [**tiktok-marketing-roi-calculator**](https://github.com/HyVoid/tiktok-marketing-roi-calculator) — Benchmark TikTok campaign results and standardize monthly agency performance reporting against strategic targets.
+* [**Membership-Engagement-Analytics-Workspace**](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace) — Identify member churn risk and engagement trends across lifetime participation history to guide retention actions.
+* [**igaming-affiliate-ftd-analyzer-excel**](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel) — Evaluate affiliate and media-buying cohorts against cost-per-first-time-depositor thresholds to guide scale, hold, or cut decisions.
 
 ---
 
 ## Privacy & Data Handling Notice
 
-The free browser calculator accepts CSV uploads or pasted data. **This README does not establish whether that data is processed only in your browser, transmitted to a server, or retained.** Do not use real production exports until you have reviewed the web tool's current privacy and data-handling information and confirmed that its use is approved by your organization.
+The free browser trial accepts CSV uploads or pasted data. **This README does not establish whether that data is processed only in your browser, transmitted to a server, or retained.** Do not use real production exports until you have reviewed the web tool's current privacy and data-handling information and confirmed that its use is approved by your organization.
 
 For testing and public support requests:
 
-- Use synthetic data wherever possible. If you use de-identified samples, remove direct and indirect identifiers, including customer names, email addresses, phone numbers, postal addresses, order IDs, CRM record IDs, and any fields that could be combined to identify a person or account.
-- Do not submit raw CRM or Shopify exports, customer-level transaction details, login credentials, or confidential campaign and commercial data to public GitHub Issues or Discussions.
-- To reproduce a problem, share the column names, a few fabricated example rows, approximate row counts, the error message, and the expected versus actual result. Make sure examples cannot be linked back to real customers or accounts.
+* Use synthetic data wherever possible. If you use de-identified samples, remove direct and indirect identifiers, including customer names, email addresses, phone numbers, postal addresses, order IDs, CRM record IDs, and any fields that could be combined to identify a person or account.
+* Do not submit raw CRM or Shopify exports, customer-level transaction details, login credentials, or confidential campaign and commercial data to public GitHub Issues or Discussions.
+* To reproduce a problem, share the column names, a few fabricated example rows, approximate row counts, the error message, and the expected versus actual result. Make sure examples cannot be linked back to real customers or accounts.
 
 ---
 
 ## License
 
-Licensed under the **Apache License 2.0**.
+The documentation, sample assets, and repository source files hosted in this GitHub repository are licensed under the **Apache License 2.0**. See the [`LICENSE`](LICENSE) file in this repository for full legal details.
 
-This project is distributed under the terms of the Apache License 2.0. See the `LICENSE` file in this repository for full legal details.
+The full downloadable commercial Excel workbook (`.xlsx`) distributed through [Theseus Workshop](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution) is governed by its applicable product purchase and usage terms.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your marketing attribution and budget decisions clearer, smoother, and more rewarding.
