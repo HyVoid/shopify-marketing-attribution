@@ -11,7 +11,7 @@ A lightweight **CRM-to-Shopify marketing attribution Excel template** designed t
 
 Built for small businesses, solo operators, and B2B or high-ticket ecommerce teams, this **offline-to-online revenue attribution spreadsheet** uses deterministic email matching via native Excel formulas (`XLOOKUP` and `SUMIFS`)—requiring zero SQL, zero VBA macros, zero API engineering, and no recurring SaaS subscription. Paste your standard CSV exports to reconcile 90+ day sales cycles, filter out refunded orders, and evaluate ad channels by actual Shopify net revenue rather than front-end lead volume.
 
-> **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/crm-shopify-marketing-attribution-excel/) — Explore a representative CRM-to-Shopify attribution workflow in your browser using sample or de-identified CSV data (no signup required). This trial demonstrates the core problem-solving process; it does not include the full analysis, validation, and reusable reporting capabilities of the Excel workbook. *(Review the [Privacy & Data Handling Notice](#privacy--data-handling-notice) before using any non-sample data.)*
+> **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/shopify-marketing-attribution/) — Explore a representative CRM-to-Shopify attribution workflow in your browser using sample or de-identified CSV data (no signup required). This trial demonstrates the core problem-solving process; it does not include the full analysis, validation, and reusable reporting capabilities of the Excel workbook. *(Review the [Privacy & Data Handling Notice](#privacy--data-handling-notice) before using any non-sample data.)*
 >
 > **Use the full Excel workbook:** [Get the CRM-to-Shopify Marketing Attribution Excel Template (.xlsx)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution) — Download the unlocked, actively maintained `.xlsx` workbook for repeatable monthly ROAS, CAC, and pipeline reconciliation offline (backed by a 30-day money-back guarantee).
 >
@@ -64,7 +64,7 @@ Follow this repeatable monthly routine in the **Full Excel Workbook (`.xlsx`)** 
 4. **Check Automated Hygiene Guardrails:** Review any highlighted alerts for malformed emails, duplicate IDs, or unmapped UTM source names so messy exports do not silently skew your totals.
 5. **Inspect `Channel_ROI_Dashboard` & Decide:** Review verified net Shopify revenue, Realized ROAS, CAC, First-Touch vs. Last-Touch credit, and CRM stage drop-offs—knowing every attributed dollar ties back to an actual paid Shopify Order ID.
 
-> **Trying the workflow first in GitHub Pages:** You can experience a simplified version of **Steps 1–3 and the core email-matching output** right now in the [Interactive Browser Trial](https://hyvoid.github.io/crm-shopify-marketing-attribution-excel/) using sample or synthetic CSVs. Full refund filtering, multi-month cohort retention, CRM stage lookups, data validation guardrails, and reusable custom channel dictionaries require the [Full Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution).
+> **Trying the workflow first in GitHub Pages:** You can experience a simplified version of **Steps 1–3 and the core email-matching output** right now in the [Interactive Browser Trial](https://hyvoid.github.io/shopify-marketing-attribution/) using sample or synthetic CSVs. Full refund filtering, multi-month cohort retention, CRM stage lookups, data validation guardrails, and reusable custom channel dictionaries require the [Full Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/dsgleu?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=crm-shopify-attribution).
 
 ---
 
@@ -301,7 +301,7 @@ This product is maintained and improved through practical use and user feedback.
 
 * **Questions & workflow fit:** [Ask about CRM imports, Shopify order matching, UTM attribution, or ROAS / CAC interpretation](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 * **Ideas & improvements:** [Suggest another attribution workflow, matching rule, channel view, or reporting output](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-* **Report a bug or issue:** [Open the CRM-to-Shopify attribution issue form](https://github.com/HyVoid/crm-shopify-marketing-attribution-excel/issues/new?template=bug-report.yml)
+* **Report a bug or issue:** [Open the CRM-to-Shopify attribution issue form](https://github.com/HyVoid/shopify-marketing-attribution/issues/new?template=bug-report.yml)
 * **Product updates & changelog:** [Follow product updates and maintenance notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 *Privacy reminder: Share synthetic or anonymized data only. Never post customer email addresses, customer names, order records, raw CRM or Shopify exports, ad account credentials, or unredacted commercial campaign data in public GitHub Issues or Discussions.*
@@ -322,7 +322,7 @@ Theseus Workshop turns established business and operational logic into practical
 Explore related marketing and commercial analytics workbooks that support adjacent budget, audit, and retention decisions:
 
 * [**Marketing-Audit-Decision-Console**](https://github.com/HyVoid/Marketing-Audit-Decision-Console) — Audit overall marketing channel performance by reconciling ad spend with revenue attribution to decide what to fix first.
-* [**Marketing-Budget-Allocation-Simulator**](https://github.com/HyVoid/Marketing-Budget-Allocation-Simulator) — Model where the next dollar of marketing spend should go across channels using portfolio logic and return simulation.
+* [**Marketing-Budget-Allocation**](https://github.com/HyVoid/Marketing-Budget-Allocation) — Model where the next dollar of marketing spend should go across channels using portfolio logic and return simulation.
 * [**Paid-Media-Data-Hub**](https://github.com/HyVoid/Paid-Media-Data-Hub) — Standardize raw paid media exports into clean, decision-ready channel performance reports.
 * [**tiktok-marketing-roi-calculator**](https://github.com/HyVoid/tiktok-marketing-roi-calculator) — Benchmark TikTok campaign results and standardize monthly agency performance reporting against strategic targets.
 * [**Membership-Engagement-Analytics-Workspace**](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace) — Identify member churn risk and engagement trends across lifetime participation history to guide retention actions.
