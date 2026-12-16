@@ -326,7 +326,7 @@ Explore related marketing and commercial analytics workbooks that support adjace
 * [**Paid-Media-Data-Hub**](https://github.com/HyVoid/Paid-Media-Data-Hub) — Standardize raw paid media exports into clean, decision-ready channel performance reports.
 * [**tiktok-marketing-roi-calculator**](https://github.com/HyVoid/tiktok-marketing-roi-calculator) — Benchmark TikTok campaign results and standardize monthly agency performance reporting against strategic targets.
 * [**Membership-Engagement-Analytics-Workspace**](https://github.com/HyVoid/Membership-Engagement-Analytics-Workspace) — Identify member churn risk and engagement trends across lifetime participation history to guide retention actions.
-* [**igaming-affiliate-ftd-analyzer-excel**](https://github.com/HyVoid/igaming-affiliate-ftd-analyzer-excel) — Evaluate affiliate and media-buying cohorts against cost-per-first-time-depositor thresholds to guide scale, hold, or cut decisions.
+* [**affiliate-analyzer-excel**](https://github.com/HyVoid/affiliate-analyzer-excel) — Evaluate affiliate and media-buying cohorts against cost-per-first-time-depositor thresholds to guide scale, hold, or cut decisions.
 
 ---
 
